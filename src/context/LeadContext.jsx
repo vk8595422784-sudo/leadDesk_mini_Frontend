@@ -61,7 +61,7 @@ export const LeadProvider = ({ children }) => {
     dispatch({ type: leadActions.START_LOADING });
 
     try {
-      const response = await api.post(" /leads", leadData);
+      const response = await api.post("/leads", leadData);
       const lead = getResponseData(response);
       dispatch({ type: leadActions.ADD_LEAD, payload: lead });
       return lead;
