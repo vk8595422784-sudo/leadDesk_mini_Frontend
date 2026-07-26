@@ -1,0 +1,91 @@
+.site-shell {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(13, 110, 253, 0.08), rgba(246, 247, 251, 0) 42%),
+    #f6f7fb;
+}
+
+.auth-page {
+  background:
+    linear-gradient(135deg, rgba(13, 110, 253, 0.12), rgba(25, 135, 84, 0.1)),
+    #f6f7fb;
+}
+
+.admin-page {
+  background: #f6f7fb;
+}
+
+.metric-box,
+.summary-tile {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  background: #fff;
+  padding: 1rem;
+}
+
+.metric-box {
+  height: 100%;
+}
+
+.metric-box strong,
+.metric-box span,
+.summary-tile span,
+.summary-tile strong {
+  display: block;
+}
+
+.metric-box span,
+.summary-tile span {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.summary-tile strong {
+  margin-top: 0.25rem;
+  font-size: 1.75rem;
+}
+
+.message-cell {
+  max-width: 360px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lead-card-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.lead-card {
+  border-radius: 8px;
+}
+
+.lead-card-message {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.min-w-0 {
+  min-width: 0;
+}
+
+@media (max-width: 575.98px) {
+  .home-title {
+    font-size: 2rem;
+  }
+
+  .lead {
+    font-size: 1rem;
+  }
+
+  .summary-tile {
+    padding: 0.85rem;
+  }
+
+  .summary-tile strong {
+    font-size: 1.45rem;
+  }
+}
